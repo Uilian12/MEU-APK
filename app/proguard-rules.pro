@@ -1,0 +1,7 @@
+-keepattributes Signature,InnerClasses,EnclosingMethod,RuntimeVisibleAnnotations,RuntimeVisibleParameterAnnotations
+-keep class androidx.media3.session.** { *; }
+-dontwarn androidx.media3.**
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-dontwarn org.conscrypt.**
+-dontwarn javax.annotation.**
